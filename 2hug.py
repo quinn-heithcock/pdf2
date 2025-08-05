@@ -1,6 +1,3 @@
-import streamlit as st
-import pdfplumber
-import re
 
 # ------------------ ARCHITECTURAL EXTRACTOR ------------------
 def extract_store_info(pdf_file):
